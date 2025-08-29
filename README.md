@@ -6,9 +6,7 @@
 ---
 
 ## 🔧 Tools & Technologies
-- **Languages:** SQL, Python, R, LaTeX  
-- **Data & Analytics:** Excel, Tableau, Power BI, Streamlit  
-- **Other Tools:** Git, Photoshop, Affinity Designer  
+**Programming & Data:** Excel, SQL, Python, R, LaTeX, Java Script
 
 ---
 
