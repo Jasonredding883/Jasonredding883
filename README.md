@@ -20,7 +20,7 @@ Here are some of my key personal projects:
   Public repo showcasing my Daily Movie Games website, with screenshots and a deployed link.  
 
 - [**Tableau Visualisations**](https://public.tableau.com/app/profile/jason.redding4616/vizzes)         
-  Various informative dahsboards and visulisations created on Tableau.
+  Various informative dashboards and visulisations created on Tableau.
 
 ---
 
