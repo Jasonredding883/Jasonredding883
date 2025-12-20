@@ -19,7 +19,7 @@ Here are some of my key personal projects:
 - [**Daily Movie Games Website**](https://github.com/Jasonredding883/DailyMovieGames)  
   Public repo showcasing my Daily Movie Games website, with screenshots and a deployed link.  
 
-- [**Tableau Visualisations**](https://public.tableau.com/app/profile/jason.redding4616/vizzes)
+- [**Tableau Visualisations**](https://public.tableau.com/app/profile/jason.redding4616/vizzes)         
   Various informative dahsboards and visulisations created on Tableau.
 
 ---
