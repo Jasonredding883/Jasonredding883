@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Jason Redding
 
-🎓 Mathematics & Economics graduate | 📊 Aspiring Data Analyst  
+🎓 Mathematics & Economics graduate | 📊 Data Analyst  
 🔎 Interested in data analytics and data visualisation  
 
 ---
